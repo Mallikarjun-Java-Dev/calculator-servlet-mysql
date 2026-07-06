@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Servlet Calculator</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<main class="shell">
+    <header class="topbar">
+        <a class="brand" href="index.html">Servlet Calculator</a>
+        <nav>
+            <a href="index.html">Calculator</a>
+            <a href="history">History</a>
+        </nav>
+    </header>
+
+    <section class="panel calculator-panel">
+        <p class="eyebrow">MySQL backed</p>
+        <h1>Simple calculator</h1>
+        <form action="calculate" method="post" class="calculator-form">
+            <label>
+                First number
+                <input type="number" name="firstNumber" step="any" placeholder="12.5" required>
+            </label>
+
+            <label>
+                Operation
+                <select name="operator" required>
+                    <option value="ADD">Addition (+)</option>
+                    <option value="SUBTRACT">Subtraction (-)</option>
+                    <option value="MULTIPLY">Multiplication (*)</option>
+                    <option value="DIVIDE">Division (/)</option>
+                </select>
+            </label>
+
+            <label>
+                Second number
+                <input type="number" name="secondNumber" step="any" placeholder="4" required>
+            </label>
+
+            <button type="submit" class="button primary">Calculate and save</button>
+        </form>
+    </section>
+</main>
+</body>
+</html>
