@@ -6,21 +6,21 @@ A simple Maven web application that uses Java Servlets, HTML/CSS, JDBC, and MySQ
 
 ```text
 calculator-servlet-mysql/
-├── pom.xml
-├── src/main/java/com/example/calculator
-│   ├── config/DatabaseConfig.java
-│   ├── dao/CalculationDao.java
-│   ├── model/CalculationRecord.java
-│   ├── service/CalculatorService.java
-│   └── web/
-│       ├── CalculateServlet.java
-│       ├── HistoryServlet.java
-│       └── HtmlRenderer.java
-├── src/main/resources/db/schema.sql
-└── src/main/webapp
-    ├── index.html
-    ├── assets/styles.css
-    └── WEB-INF/web.xml
+|-- pom.xml
+|-- src/main/java/com/example/calculator
+|   |-- config/DatabaseConfig.java
+|   |-- dao/CalculationDao.java
+|   |-- model/CalculationRecord.java
+|   |-- service/CalculatorService.java
+|   `-- web/
+|       |-- CalculateServlet.java
+|       |-- HistoryServlet.java
+|       `-- HtmlRenderer.java
+|-- src/main/resources/db/schema.sql
+`-- src/main/webapp
+    |-- index.html
+    |-- assets/styles.css
+    `-- WEB-INF/web.xml
 ```
 
 ## Requirements
@@ -87,6 +87,22 @@ Build the WAR first:
 ```bash
 mvn clean package
 ```
+
+Create a local `.env` file from the example and set your own password:
+
+```bash
+cp .env.example .env
+```
+
+Example `.env` values:
+
+```env
+MYSQL_ROOT_PASSWORD=your_private_password
+DB_USER=root
+DB_PASSWORD=your_private_password
+```
+
+Do not commit `.env`. It is ignored by Git.
 
 Then start MySQL and Tomcat:
 
